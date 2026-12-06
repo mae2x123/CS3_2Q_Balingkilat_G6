@@ -5,7 +5,7 @@ class Movie:
         self.title = title
         self.genre = genre
         self.director = director
-        self.release_year = realease_year
+        self.release_year = release_year
         self.duration = duration 
 
     def __str__(self):
