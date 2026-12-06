@@ -1,6 +1,6 @@
 
 # Mary Louize P. Carbungco - Container Class
-
+from Amador import Movie
 class Watchlist:
     def __init__(self):
         self.movies = []
